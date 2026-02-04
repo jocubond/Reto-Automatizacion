@@ -1,4 +1,4 @@
-# QA Automation Test Suite
+# Test Suite - Automatización
 
 Solucion a la prueba tecnica de QA usando Ruby, BDD y Page Object Model.
 
