@@ -1,0 +1,20 @@
+# frozen_string_literal: true
+
+require 'cucumber/rake/task'
+
+# Tarea principal - ejecuta todas las pruebas
+Cucumber::Rake::Task.new(:test) do |t|
+  t.cucumber_opts = 'features/ --format progress --format html --out reports/resultado.html'
+end
+
+# Ejecutar por tag especifico
+# Uso: rake test:tag[nombre_del_tag]
+namespace :test do
+  desc 'Ejecutar pruebas por tag'
+  task :tag, [:nombre] do |_t, args|
+    tag = args[:nombre] || 'login'
+    sh "bundle exec cucumber features/ --tags @#{tag} --format progress"
+  end
+end
+
+task default: :test

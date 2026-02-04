@@ -1,0 +1,32 @@
+# Dependencias
+vendor/
+.bundle/
+
+# Reportes generados (se regeneran en cada ejecución)
+**/reports/*.html
+**/reports/screenshots/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.sublime-*
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Ruby
+*.gem
+*.rbc
+/.config
+/coverage/
+/InstalledFiles
+/pkg/
+/spec/reports/
+/tmp/
+
+# Variables de entorno (si las usas)
+.env
+.env.local

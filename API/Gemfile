@@ -1,0 +1,11 @@
+# frozen_string_literal: true
+
+source 'https://rubygems.org'
+
+gem 'base64'
+gem 'cucumber', '~> 9.0'
+gem 'httparty', '~> 0.21'
+gem 'json-schema', '~> 4.0'
+gem 'logger'
+gem 'rspec', '~> 3.12'
+gem 'win32ole'
